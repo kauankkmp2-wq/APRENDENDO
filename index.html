@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberCircuit | Training Center</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="background-grid"></div>
+<div class="glow glow-purple"></div>
+<div class="glow glow-blue"></div>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-mark">
+                <span>⌁</span>
+            </div>
+
+            <div class="brand-text">
+                <strong>CYBER<span>CIRCUIT</span></strong>
+                <small>TRAINING ENVIRONMENT</small>
+            </div>
+        </div>
+
+        <div class="sidebar-section-label">OPERATIONS</div>
+
+        <nav class="nav">
+
+            <button class="nav-button active" data-page="dashboard">
+                <span class="nav-symbol">◈</span>
+                <span>Command Center</span>
+                <span class="nav-indicator"></span>
+            </button>
+
+            <button class="nav-button" data-page="missions">
+                <span class="nav-symbol">⚡</span>
+                <span>Mission Board</span>
+                <span class="nav-count">04</span>
+            </button>
+
+            <button class="nav-button" data-page="academy">
+                <span class="nav-symbol">⌬</span>
+                <span>Cyber Academy</span>
+            </button>
+
+            <button class="nav-button" data-page="labs">
+                <span class="nav-symbol">▣</span>
+                <span>Sandbox Labs</span>
+            </button>
+
+            <button class="nav-button" data-page="terminal">
+                <span class="nav-symbol">$_</span>
+                <span>Terminal</span>
+            </button>
+
+        </nav>
+
+        <div class="sidebar-section-label">INTELLIGENCE</div>
+
+        <nav class="nav">
+
+            <button class="nav-button" data-page="network">
+                <span class="nav-symbol">◎</span>
+                <span>Network Map</span>
+            </button>
+
+            <button class="nav-button" data-page="arsenal">
+                <span class="nav-symbol">⌘</span>
+                <span>Tool Arsenal</span>
+            </button>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-box">
+
+                <div class="upgrade-top">
+                    <span>✦</span>
+                    <span>YOUR JOURNEY</span>
+                </div>
+
+                <h3>Become a<br>Cyber Defender.</h3>
+
+                <p>Conhecimento é sua maior arma.</p>
+
+                <div class="upgrade-decoration">01</div>
+
+            </div>
+
+
+            <div class="user-profile">
+
+                <div class="user-avatar">C</div>
+
+                <div class="user-data">
+                    <strong>Cyber Rookie</strong>
+                    <span>LEVEL 01 · RECRUIT</span>
+                </div>
+
+                <button class="profile-more">···</button>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <span class="top-tag">SECURE CONNECTION</span>
+
+                <span class="connection-indicator"></span>
+
+                <span class="connection-text">ENCRYPTED SESSION</span>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="date-label">TRAINING MODE / 2026</div>
+
+                <button class="top-button" id="alertButton">
+                    ♢ <span>Alerts</span>
+                </button>
+
+                <div class="top-avatar">C</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD -->
+        <section class="page active" id="dashboard">
+
+
+            <!-- HERO -->
+            <section class="hero">
+
+                <div class="hero-content">
+
+                    <div class="hero-label">
+                        <span class="hero-dot"></span>
+                        SYSTEM READY
+                    </div>
+
+                    <p class="hero-pretitle">WELCOME TO YOUR OPERATIONS CENTER</p>
+
+                    <h1>
+                        THINK LIKE A HACKER.<br>
+                        <span>DEFEND LIKE A PRO.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Explore systems, understand vulnerabilities and develop
+                        the skills of an ethical cybersecurity professional.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <button class="hero-button" data-go="missions">
+                            <span>START YOUR MISSION</span>
+                            <span class="button-arrow">↗</span>
+                        </button>
+
+                        <button class="outline-button" data-go="academy">
+                            EXPLORE ACADEMY
+                        </button>
+
+                    </div>
+
+                    <div class="hero-bottom-info">
+                        <span>◈ ETHICAL TRAINING ONLY</span>
+                        <span>◈ CONTROLLED ENVIRONMENTS</span>
+                    </div>
+
+                </div>
+
+
+                <!-- VISUAL -->
+                <div class="hero-visual">
+
+                    <div class="orbital orbital-one"></div>
+                    <div class="orbital orbital-two"></div>
+                    <div class="orbital orbital-three"></div>
+
+                    <div class="central-core">
+                        <div class="core-inner">
+                            <span>CC</span>
+                            <small>CORE</small>
+                        </div>
+                    </div>
+
+                    <div class="orbit-node node-one">
+                        <span>⌘</span>
+                    </div>
+
+                    <div class="orbit-node node-two">
+                        <span>⌬</span>
+                    </div>
+
+                    <div class="orbit-node node-three">
+                        <span>◉</span>
+                    </div>
+
+                    <div class="orbit-node node-four">
+                        <span>⚡</span>
+                    </div>
+
+                    <div class="visual-label label-one">
+                        <span>NETWORK</span>
+                        <strong>ONLINE</strong>
+                    </div>
+
+                    <div class="visual-label label-two">
+                        <span>SECURITY</span>
+                        <strong>ACTIVE</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- STATS -->
+            <section class="stats">
+
+                <div class="stat-box stat-xp">
+
+                    <div class="stat-heading">
+                        <span>EXPERIENCE</span>
+                        <span class="stat-color">✦</span>
+                    </div>
+
+                    <div class="stat-number">
+                        <strong id="xp">0</strong>
+                        <small>XP</small>
+                    </div>
+
+                    <div class="xp-track">
+                        <div id="xpBar"></div>
+                    </div>
+
+                    <div class="stat-footer">
+                        <span>LEVEL 01</span>
+                        <span id="xpNext">100 XP TO LEVEL UP</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-box stat-purple">
+
+                    <div class="stat-heading">
+                        <span>MISSIONS COMPLETED</span>
+                        <span class="stat-color">✧</span>
+                    </div>
+
+                    <div class="stat-number">
+                        <strong id="completed">0</strong>
+                        <small>/ 12</small>
+                    </div>
+
+                    <div class="stat-footer">
+                        <span>MISSION PROGRESS</span>
+                        <span id="missionProgress">0%</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-box stat-blue">
+
+                    <div class="stat-heading">
+                        <span>SKILLS UNLOCKED</span>
+                        <span class="stat-color">⌬</span>
+                    </div>
+
+                    <div class="stat-number">
+                        <strong id="skills">0</strong>
+                        <small>SKILLS</small>
+                    </div>
+
+                    <div class="stat-footer">
+                        <span>KNOWLEDGE BASE</span>
+                        <span>EXPANDING</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-box stat-orange">
+
+                    <div class="stat-heading">
+                        <span>STREAK</span>
+                        <span class="stat-color">♨</span>
+                    </div>
+
+                    <div class="stat-number">
+                        <strong>0</strong>
+                        <small>DAYS</small>
+                    </div>
+
+                    <div class="stat-footer">
+                        <span>DAILY TRAINING</span>
+                        <span>START TODAY</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MAIN GRID -->
+            <section class="dashboard-grid">
+
+
+                <!-- MISSIONS -->
+                <div class="section missions-section">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <div class="section-kicker">YOUR NEXT OBJECTIVES</div>
+                            <h2>Mission <span>Board</span></h2>
+                        </div>
+
+                        <button class="small-link" data-go="missions">
+                            ALL MISSIONS ↗
+                        </button>
+
+                    </div>
+
+
+                    <div class="mission-cards">
+
+
+                        <article class="mission-card mission-network">
+
+                            <div class="mission-card-top">
+
+                                <span class="mission-type">NETWORK SECURITY</span>
+
+                                <span class="difficulty easy">EASY</span>
+
+                            </div>
+
+                            <div class="mission-art">
+                                <div class="network-art">
+                                    <div class="network-ring"></div>
+                                    <div class="network-ring ring-two"></div>
+                                    <span class="network-center">◎</span>
+                                    <span class="network-point point-a"></span>
+                                    <span class="network-point point-b"></span>
+                                    <span class="network-point point-c"></span>
+                                    <span class="network-point point-d"></span>
+                                </div>
+                            </div>
+
+                            <h3>Operation: First Contact</h3>
+
+                            <p>
+                                Descubra como dispositivos se comunicam
+                                através de uma rede.
+                            </p>
+
+                            <div class="mission-card-footer">
+
+                                <span>◈ 100 XP</span>
+
+                                <button class="mission-start" data-mission="network">
+                                    START →
+                                </button>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="mission-card mission-linux">
+
+                            <div class="mission-card-top">
+
+                                <span class="mission-type">LINUX SYSTEM</span>
+
+                                <span class="difficulty easy">EASY</span>
+
+                            </div>
+
+                            <div class="mission-art linux-art">
+
+                                <div class="linux-screen">
+                                    <span>root@cyber:~</span>
+                                    <span>$ whoami</span>
+                                    <span class="linux-result">cyberrookie</span>
+                                    <span>$ <i class="cursor"></i></span>
+                                </div>
+
+                            </div>
+
+                            <h3>Operation: Ghost Shell</h3>
+
+                            <p>
+                                Conheça o terminal Linux e seus comandos
+                                fundamentais.
+                            </p>
+
+                            <div class="mission-card-footer">
+
+                                <span>◈ 150 XP</span>
+
+                                <button class="mission-start" data-mission="linux">
+                                    START →
+                                </button>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="mission-card mission-web">
+
+                            <div class="mission-card-top">
+
+                                <span class="mission-type">WEB SECURITY</span>
+
+                                <span class="difficulty medium">MEDIUM</span>
+
+                            </div>
+
+                            <div class="mission-art web-art">
+
+                                <div class="web-shield">
+                                    <span>⌑</span>
+                                </div>
+
+                                <div class="web-lines"></div>
+
+                            </div>
+
+                            <h3>Operation: Web Hunter</h3>
+
+                            <p>
+                                Entenda HTTP, requisições, respostas e
+                                segurança de aplicações.
+                            </p>
+
+                            <div class="mission-card-footer">
+
+                                <span>◈ 200 XP</span>
+
+                                <button class="mission-start" data-mission="web">
+                                    START →
+                                </button>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT SIDE -->
+                <aside class="intel-column">
+
+
+                    <!-- SCANNER -->
+                    <div class="intel-panel scanner-panel">
+
+                        <div class="intel-heading">
+                            <span>◉ LIVE SCANNER</span>
+                            <span class="live-label">LIVE</span>
+                        </div>
+
+                        <div class="scanner">
+
+                            <div class="scanner-grid"></div>
+
+                            <div class="scanner-sweep"></div>
+
+                            <div class="scanner-center">
+                                <span>⌬</span>
+                            </div>
+
+                            <div class="scanner-dot dot-a"></div>
+                            <div class="scanner-dot dot-b"></div>
+                            <div class="scanner-dot dot-c"></div>
+
+                        </div>
+
+                        <div class="scanner-data">
+
+                            <div>
+                                <span>SIMULATION STATUS</span>
+                                <strong id="scanStatus">IDLE</strong>
+                            </div>
+
+                            <div>
+                                <span>THREAT DETECTION</span>
+                                <strong class="safe">0 THREATS</strong>
+                            </div>
+
+                        </div>
+
+                        <button class="scan-button" id="scanButton">
+                            <span>INITIATE SCAN</span>
+                            <span>⌕</span>
+                        </button>
+
+                    </div>
+
+
+                    <!-- ACTIVITY -->
+                    <div class="intel-panel activity-panel">
+
+                        <div class="intel-heading">
+                            <span>ACTIVITY LOG</span>
+                            <span class="log-icon">⌁</span>
+                        </div>
+
+                        <div class="activity-list" id="activityList">
+
+                            <div class="activity-entry">
+                                <span class="activity-marker purple-marker"></span>
+                                <div>
+                                    <strong>System initialized</strong>
+                                    <small>CyberCircuit environment ready</small>
+                                </div>
+                                <time>NOW</time>
+                            </div>
+
+                            <div class="activity-entry">
+                                <span class="activity-marker blue-marker"></span>
+                                <div>
+                                    <strong>Training mode enabled</strong>
+                                    <small>Safe environment active</small>
+                                </div>
+                                <time>NOW</time>
+                            </div>
+
+                            <div class="activity-entry">
+                                <span class="activity-marker green-marker"></span>
+                                <div>
+                                    <strong>Awaiting operator</strong>
+                                    <small>Choose your first mission</small>
+                                </div>
+                                <time>NOW</time>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DAILY CHALLENGE -->
+                    <div class="challenge-panel">
+
+                        <div class="challenge-decoration">?</div>
+
+                        <span class="challenge-tag">DAILY CHALLENGE</span>
+
+                        <h3>What does DNS<br>actually do?</h3>
+
+                        <p>
+                            Discover how domain names are translated
+                            into IP addresses.
+                        </p>
+
+                        <button class="challenge-button" id="challengeButton">
+                            TAKE CHALLENGE ↗
+                        </button>
+
+                    </div>
+
+
+                </aside>
+
+            </section>
+
+
+            <footer class="footer">
+                <span>CYBERCIRCUIT // EDUCATIONAL ENVIRONMENT</span>
+                <span>BUILD YOUR KNOWLEDGE. DEFEND THE DIGITAL WORLD.</span>
+            </footer>
+
+        </section>
+
+
+        <!-- MISSIONS PAGE -->
+        <section class="page secondary-page" id="missions">
+
+            <div class="page-title-block">
+                <span class="section-kicker">OBJECTIVES & OPERATIONS</span>
+                <h1>Mission <span>Board</span></h1>
+                <p>Escolha sua operação e comece a desenvolver suas habilidades.</p>
+            </div>
+
+            <div class="mission-list">
+
+                <div class="mission-row">
+                    <span class="mission-row-icon green-icon">◎</span>
+                    <div>
+                        <strong>First Contact</strong>
+                        <small>Fundamentos de redes · 15 minutos</small>
+                    </div>
+                    <span class="difficulty easy">EASY</span>
+                    <button data-mission="network">EXECUTE →</button>
+                </div>
+
+                <div class="mission-row">
+                    <span class="mission-row-icon blue-icon">$_</span>
+                    <div>
+                        <strong>Ghost Shell</strong>
+                        <small>Linux e terminal · 20 minutos</small>
+                    </div>
+                    <span class="difficulty easy">EASY</span>
+                    <button data-mission="linux">EXECUTE →</button>
+                </div>
+
+                <div class="mission-row">
+                    <span class="mission-row-icon purple-icon">⌑</span>
+                    <div>
+                        <strong>Web Hunter</strong>
+                        <small>Fundamentos HTTP · 25 minutos</small>
+                    </div>
+                    <span class="difficulty medium">MEDIUM</span>
+                    <button data-mission="web">EXECUTE →</button>
+                </div>
+
+                <div class="mission-row">
+                    <span class="mission-row-icon orange-icon">⌘</span>
+                    <div>
+                        <strong>Digital Footprint</strong>
+                        <small>Privacidade digital · 20 minutos</small>
+                    </div>
+                    <span class="difficulty easy">EASY</span>
+                    <button data-mission="privacy">EXECUTE →</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACADEMY -->
+        <section class="page secondary-page" id="academy">
+
+            <div class="page-title-block">
+                <span class="section-kicker">KNOWLEDGE DATABASE</span>
+                <h1>Cyber <span>Academy</span></h1>
+                <p>Aprenda do zero. Evolua no seu ritmo.</p>
+            </div>
+
+            <div class="academy-grid">
+
+                <article class="academy-card green-academy">
+                    <span class="academy-number">01</span>
+                    <span class="academy-icon">◎</span>
+                    <h2>Networking</h2>
+                    <p>IP, DNS, TCP, UDP, portas e protocolos.</p>
+                    <button data-mission="network">ACCESS MODULE →</button>
+                </article>
+
+                <article class="academy-card blue-academy">
+                    <span class="academy-number">02</span>
+                    <span class="academy-icon">$_</span>
+                    <h2>Linux</h2>
+                    <p>Terminal, arquivos, permissões e sistemas.</p>
+                    <button data-mission="linux">ACCESS MODULE →</button>
+                </article>
+
+                <article class="academy-card purple-academy">
+                    <span class="academy-number">03</span>
+                    <span class="academy-icon">⌑</span>
+                    <h2>Web Security</h2>
+                    <p>HTTP, cookies, sessões e vulnerabilidades.</p>
+                    <button data-mission="web">ACCESS MODULE →</button>
+                </article>
+
+                <article class="academy-card orange-academy">
+                    <span class="academy-number">04</span>
+                    <span class="academy-icon">♢</span>
+                    <h2>Privacy</h2>
+                    <p>Proteção de dados, senhas e privacidade.</p>
+                    <button data-mission="privacy">ACCESS MODULE →</button>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LABS -->
+        <section class="page secondary-page" id="labs">
+
+            <div class="page-title-block">
+                <span class="section-kicker">PRACTICE ZONE</span>
+                <h1>Sandbox <span>Labs</span></h1>
+                <p>Ambientes de treinamento para praticar com segurança.</p>
+            </div>
+
+            <div class="lab-feature">
+
+                <div class="lab-visual">
+                    <div class="lab-orbit"></div>
+                    <div class="lab-orbit orbit-small"></div>
+                    <div class="lab-core">⌬</div>
+                </div>
+
+                <div class="lab-text">
+                    <span class="difficulty easy">BEGINNER ZONE</span>
+                    <h2>Seu primeiro<br>laboratório.</h2>
+                    <p>
+                        Vamos criar ambientes simulados para aprender
+                        comandos, redes e segurança sem atacar sistemas reais.
+                    </p>
+                    <button class="hero-button" data-go="terminal">
+                        OPEN TRAINING ENVIRONMENT →
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TERMINAL -->
+        <section class="page secondary-page" id="terminal">
+
+            <div class="page-title-block">
+                <span class="section-kicker">COMMAND LINE INTERFACE</span>
+                <h1>Cyber <span>Terminal</span></h1>
+                <p>Terminal educacional. Comandos simulados, ambiente seguro.</p>
+            </div>
+
+            <div class="terminal-window">
+
+                <div class="terminal-window-header">
+                    <div class="terminal-window-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <span>cyberrookie@cybercircuit: ~</span>
+
+                    <span class="terminal-secure">SECURE LAB</span>
+                </div>
+
+                <div class="terminal-screen" id="terminalScreen">
+
+                    <div class="terminal-welcome">
+                        <pre>
+   ____      _               ____ _          _ _ 
+  / ___|   _| |__   ___ _ __ / ___(_)_ __ ___ _| |
+ | |  | | | | '_ \ / _ \ '__| |   | | '__/ __| | |
+ | |__| |_| | |_) |  __/ |  | |___| | | | (__| | |
+  \____\__, |_.__/ \___|_|   \____|_|_|  \___|_|_|
+       |___/
+                        </pre>
+
+                        <p>CYBERCIRCUIT TRAINING SHELL v1.0</p>
+                        <p>Type <span>help</span> to view available commands.</p>
+                        <p>All commands run in a simulated environment.</p>
+                    </div>
+
+                </div>
+
+                <div class="terminal-input-line">
+
+                    <span class="terminal-prompt">rookie@cc:~$</span>
+
+                    <input
+                        type="text"
+                        id="terminalInput"
+                        placeholder="Digite um comando..."
+                        autocomplete="off"
+                    >
+
+                    <button id="terminalSubmit">ENTER ↵</button>
+
+                </div>
+
+            </div>
+
+            <div class="terminal-command-guide">
+
+                <span>QUICK COMMANDS</span>
+
+                <button class="quick-command" data-command="help">help</button>
+                <button class="quick-command" data-command="about">about</button>
+                <button class="quick-command" data-command="whoami">whoami</button>
+                <button class="quick-command" data-command="ls">ls</button>
+                <button class="quick-command" data-command="clear">clear</button>
+
+            </div>
+
+        </section>
+
+
+        <!-- NETWORK MAP -->
+        <section class="page secondary-page" id="network">
+
+            <div class="page-title-block">
+                <span class="section-kicker">INFRASTRUCTURE VISUALIZATION</span>
+                <h1>Network <span>Map</span></h1>
+                <p>Visualização simulada de uma rede de computadores.</p>
+            </div>
+
+            <div class="network-map">
+
+                <div class="map-node map-internet">
+                    <span>◎</span>
+                    <strong>INTERNET</strong>
+                </div>
+
+                <div class="map-line line-one"></div>
+
+                <div class="map-node map-router">
+                    <span>⌘</span>
+                    <strong>ROUTER</strong>
+                </div>
+
+                <div class="map-line line-two"></div>
+                <div class="map-line line-three"></div>
+                <div class="map-line line-four"></div>
+
+                <div class="map-node map-pc">
+                    <span>▣</span>
+                    <strong>PC</strong>
+                    <small>192.168.1.10</small>
+                </div>
+
+                <div class="map-node map-server">
+                    <span>▤</span>
+                    <strong>SERVER</strong>
+                    <small>192.168.1.20</small>
+                </div>
+
+                <div class="map-node map-phone">
+                    <span>▯</span>
+                    <strong>MOBILE</strong>
+                    <small>192.168.1.30</small>
+                </div>
+
+            </div>
+
+            <div class="network-explanation">
+                <span class="section-kicker">HOW IT WORKS</span>
+                <h2>Uma rede conecta dispositivos.</h2>
+                <p>
+                    O roteador permite que diferentes dispositivos
+                    se comuniquem. Os endereços IP identificam os
+                    dispositivos dentro da rede.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- ARSENAL -->
+        <section class="page secondary-page" id="arsenal">
+
+            <div class="page-title-block">
+                <span class="section-kicker">CYBERSECURITY TOOLKIT</span>
+                <h1>Tool <span>Arsenal</span></h1>
+                <p>Conheça ferramentas usadas por profissionais de segurança.</p>
+            </div>
+
+            <div class="tool-grid">
+
+                <article class="tool-card">
+                    <div class="tool-icon green-icon">⌕</div>
+                    <h2>Nmap</h2>
+                    <span>NETWORK DISCOVERY</span>
+                    <p>Exploração e análise de redes em ambientes autorizados.</p>
+                    <button class="tool-info" data-tool="nmap">LEARN MORE ↗</button>
+                </article>
+
+                <article class="tool-card">
+                    <div class="tool-icon purple-icon">⌘</div>
+                    <h2>Wireshark</h2>
+                    <span>PACKET ANALYSIS</span>
+                    <p>Captura e análise de tráfego de rede.</p>
+                    <button class="tool-info" data-tool="wireshark">LEARN MORE ↗</button>
+                </article>
+
+                <article class="tool-card">
+                    <div class="tool-icon blue-icon">$_</div>
+                    <h2>Linux</h2>
+                    <span>OPERATING SYSTEM</span>
+                    <p>Um sistema operacional essencial para aprender cybersecurity.</p>
+                    <button class="tool-info" data-tool="linux">LEARN MORE ↗</button>
+                </article>
+
+                <article class="tool-card">
+                    <div class="tool-icon orange-icon">⌑</div>
+                    <h2>Burp Suite</h2>
+                    <span>WEB SECURITY</span>
+                    <p>Ferramentas para testar segurança de aplicações web.</p>
+                    <button class="tool-info" data-tool="burp">LEARN MORE ↗</button>
+                </article>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+
+    <div class="modal">
+
+        <button class="modal-close" id="modalClose">×</button>
+
+        <span class="modal-kicker" id="modalKicker">MISSION BRIEFING</span>
+
+        <h2 id="modalTitle">Mission</h2>
+
+        <p id="modalDescription"></p>
+
+        <div class="modal-content" id="modalContent"></div>
+
+        <button class="modal-action" id="modalAction">
+            BEGIN MISSION →
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
